@@ -1,0 +1,10 @@
+PUT http://localhost:4000/patients/123e4567-e89b-12d3-a456-426614174000
+Content-Type: application/json
+
+{
+  "name":"John Doe",
+  "email":"john.doe@doe.plo",
+  "address": "123 main Street",
+  "dateOfBirth": "1996-10-12",
+  "dateOfRegistration": "2025-11-10"
+}

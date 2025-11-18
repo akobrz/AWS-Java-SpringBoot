@@ -1,0 +1,10 @@
+POST http://localhost:4000/patients
+Content-Type: application/json
+
+{
+  "name":"John Doe",
+  "email":"john.doe@doe22.pl",
+  "address": "123 main Street",
+  "dateOfBirth": "1996-10-12",
+  "dateOfRegistration": "2025-11-07"
+}
